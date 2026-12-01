@@ -1,5 +1,5 @@
 ---
-name: handdrawn-painting
+name: handdrawn-painting-skill
 description: 生成具有真实人工手绘质感的画作（水墨写意、油画、水彩、水粉、版画等）。当用户要求"画一幅……""水墨画，泰山之巅""油画，上海的雪""手绘一幅……"或指定画种+主题时使用。基于 11 幅手绘原作的风格拆解，强调可见笔触、媒材痕迹、留白与"似与不似之间"的东方美学，避免 AI 光滑塑料感。
 agent_created: true
 ---
