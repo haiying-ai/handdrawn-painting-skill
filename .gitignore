@@ -1,0 +1,15 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local scratch / generated output (not part of the skill)
+generated-images/
+*.zip
+*.log
+
+# Reference images are NOT redistributed (third-party copyright).
+# Keep the directory README.md; ignore any images dropped into it.
+assets/references/*
+!assets/references/README.md
